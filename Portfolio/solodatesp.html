@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solo Dates</title>
+
+  <style>
+    /* ===== PAGE BACKGROUND (navy) ===== */
+    body {
+      font-family: Arial;
+      background: #112250;
+      margin: 0;
+      padding: 20px;
+    }
+
+    /* ===== THE BIG LIGHT BOX IN THE MIDDLE ===== */
+    .box {
+      max-width: 900px;
+      margin: auto;
+      background: #F5F4F0;
+      border-radius: 24px;
+      overflow: hidden;
+    }
+
+    /* ===== TOP BAR (click it to go back home) ===== */
+    .menu {
+      background: #E7E2CE;
+      padding: 15px 25px;
+      border-bottom: 4px solid #BEB7A7;
+    }
+    .menu a {
+      color: #112250;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    /* ===== MAIN PART ===== */
+    .content {
+      padding: 40px;
+      color: #112250;
+    }
+    h1 { font-size: 40px; margin: 0 0 5px 0; }
+    .subtitle { color: #3B507D; margin: 0 0 10px 0; }
+
+    /* small line under the title */
+    .line {
+      width: 80px;
+      height: 5px;
+      background: #BEB7A7;
+      border-radius: 5px;
+      margin-bottom: 25px;
+    }
+
+    /* ===== THE 3 CARDS IN ONE ROW ===== */
+    .row {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;   /* 3 equal columns */
+      gap: 20px;
+    }
+
+    /* ===== ONE CARD ===== */
+    .card {
+      background: white;
+      border-radius: 14px;
+      padding: 10px 10px 16px 10px;
+      border: 1px solid #BEB7A7;
+    }
+
+    /* the picture in the card */
+    .card img {
+      width: 100%;
+      height: 220px;                        /* picture height, change if you want */
+      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+      background: #BEB7A7;
+    }
+
+    .card h3 { margin: 12px 0 6px 0; }
+
+    /* space for your sentences */
+    .card p {
+      min-height: 80px;
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.6;
+      color: #3B507D;
+    }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: #112250;
+      color: #E7E2CE;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+
+    /* ===== ON A PHONE: cards go one under the other ===== */
+    @media (max-width: 700px) {
+      .row { grid-template-columns: 1fr; }
+      .content { padding: 25px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+
+    <!-- TOP BAR -->
+    <div class="menu"><a href="index.html">My Portfolio</a></div>
+
+    <div class="content">
+
+      <!-- TITLE -->
+      <h1>Solo Dates</h1>
+      <p class="subtitle">Me, myself and I</p>
+      <div class="line"></div>
+
+      <!-- THE 3 PHOTOS -->
+      <div class="row">
+
+        <!-- Photo 1: change the picture name, title and sentences -->
+        <div class="card">
+          <img src="rilvermosa.jpg" alt="Solo date 1">
+          <h3>August 18 2025</h3>
+          <p>We only had half a day of classes, and since I didn't feel like going home yet, I decided to take a walk around Vermosa.</p>
+        </div>
+
+        <!-- Photo 2 -->
+        <div class="card">
+          <img src="vermosa1.jpg" alt="Solo date 2">
+          <h3>February 28 2025 </h3>
+          <p>Something happened, and I wasn't ready to talk about it. I didn't want to stay home, so I went somewhere far. This view at MOA somehow helped me clear my mind.</p>
+        </div>
+
+        <!-- Photo 3 -->
+        <div class="card">
+          <img src="cafe.jpg" alt="Solo date 3">
+          <h3>November 12 2026</h3>
+          <p>I wasn't feeling well, so I decided to take a half-day at work. On my way home, I craved coffee (as usual). I could've made one at home, but coffee made by someone else at a café just hits different. lol.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">Thanks for visiting my portfolio 💙</div>
+
+  </div>
+</body>
+</html>
